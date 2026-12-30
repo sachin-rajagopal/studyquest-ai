@@ -1,10 +1,12 @@
 # StudyQuest AI — Exam & Mastery OS
 
-**StudyQuest AI — Exam & Mastery OS for India: English & Tamil, PDF Exam Pack with 2/5/13-mark questions, priority order and MCQ tests.**
+Exam preparation support for students in India, in English and Tamil, created by Sachin Rajagopal.
 
-Live: https://hins-studyai.ai.studio/
+## Problem
 
-## What it does
+Students often have study material as PDFs but still have to work out what to study first, which questions to practise, and where their weak areas are. StudyQuest AI turns uploaded study material into a structured Exam Pack for revision and practice.
+
+## Features
 
 Upload a PDF and generate an Exam Pack for your exam:
 
@@ -18,8 +20,27 @@ Upload a PDF and generate an Exam Pack for your exam:
 - **Flashcards** for revision
 - **Mistake Vault** to track and revisit mistakes
 
-## Links
+Generated questions and study guidance should be checked against your textbook, syllabus, and teacher's guidance. This is a study aid; it does not guarantee marks or exam results.
+
+## Tech used
+
+- HTML
+- CSS
+- JavaScript
+
+## Live/demo link
 
 - Live app: https://hins-studyai.ai.studio/
-- Repository: https://github.com/sachin-rajagopal/studyquest-ai
-- Author: [Sachin Rajagopal](https://github.com/sachin-rajagopal)
+- GitHub Pages: https://sachin-rajagopal.github.io/studyquest-ai/
+
+## How to run
+
+1. Open either live link above in any browser — no installation is needed.
+2. Or clone this repository and open `index.html` in your browser:
+
+```bash
+git clone https://github.com/sachin-rajagopal/studyquest-ai.git
+cd studyquest-ai
+```
+
+Then open `index.html`.
